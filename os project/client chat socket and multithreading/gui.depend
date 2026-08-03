@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1765042959 source:c:\users\elatty\desktop\onee\gui\main.cpp
+	<windows.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<string>
+
+1765042959 source:c:\users\m\downloads\matireal level 3 s1 - copy\operating systems\os project\os project\client chat socket and multithreading\main.cpp
+	<windows.h>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<string>
+
